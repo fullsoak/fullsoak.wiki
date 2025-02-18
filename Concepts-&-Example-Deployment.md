@@ -16,6 +16,10 @@ https://fullsoak.onrender.com/app
 
 <img width="1000" alt="fullsoak-example-lazy-loaded-tsx" src="https://github.com/user-attachments/assets/3e27a3ad-e4dd-4709-a6f1-cb18efb201a7" />
 
+# Framework Registry
+
+https://jsr.io/@fullsoak/fullsoak
+
 # Concepts
 
 ## no build
