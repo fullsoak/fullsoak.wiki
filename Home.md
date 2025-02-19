@@ -5,5 +5,5 @@
 - HackerNews discussions: https://news.ycombinator.com/item?id=43029089
 
 
-## For the hardcore hackers among us:
+## For the hackers among us:
 - if you work with [Deno](https://deno.com/) & wish to do local development directly with this framework (or simply using a local "installation" of this framework), you could clone this GitHub repo, and then "locally link" it to your project ([example](https://khangdinh.wordpress.com/2024/12/27/developing-ts-libs-in-deno-world/))
