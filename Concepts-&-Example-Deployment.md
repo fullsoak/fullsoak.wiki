@@ -1,3 +1,21 @@
+# Minimal project structure
+
+Examples are available for [Deno](https://github.com/fullsoak/deno-examples), [Bun](https://github.com/fullsoak/bun-examples), or [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples). Below is the minimal setup for Deno:
+
+```
+fullsoak-example
+|_ src
+|  |_ components
+|  |  |_ Shared
+|  |  |  |_ styles.css
+|  |  |_ MyComponent
+|  |     |_ index.tsx
+|  |     |_ styles.css
+|  |_ main.ts
+|_ deno.jsonc
+```
+
+
 # Live Deployment
 
 https://fullsoak.onrender.com/app
@@ -24,16 +42,16 @@ https://jsr.io/@fullsoak/fullsoak
 
 ## no build
 
-It means "no bundling": we don't bundle the app into a single client mount point or server mount point; instead, each page is a separate HTML file which loads its own `.js` file (served by the framework itself), just like websites in the 90s.
+It means "no bundling": we don't bundle the app into a single client bundle (and/or server bundle) - we throw away all build configs (webpack.client.config, webpack.server.config, tsconfig, presets, plugins, etc.). Instead, we run a `main.ts` file as-is. Each web page is rendered as a separate HTML document which loads its own `.js` file (served by the framework itself), just like websites in the 90s.
 
-The component (ie `.tsx` file) can be requested directly on-the-fly (e.g. for "lazy loading" - if we choose to do so), thanks to the [import map spec](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script/type/importmap):
+The components (ie `.tsx` files) can be requested directly on-the-fly (e.g. for "lazy loading" - if we choose to do so), thanks to the [import map spec](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script/type/importmap):
 
 <img width="1075" alt="fullsoak-example-lazy-loaded-component" src="https://github.com/user-attachments/assets/a00ff754-3f46-4edf-ade1-345b3fa4d978" />
 
 
 Note that we still keep the following techniques:
 - transpiling from JSX to vanilla JS (which we can drop if we don't want to use JSX)
-- minifying / ugligying / mangling
+- minifying / uglifying / mangling
 
 ## SSR
 
@@ -48,4 +66,4 @@ Environments where we can invoke a TypeScript (`.ts`) file directly without firs
 - [Bun](https://bun.sh/)
 - [Node.js](https://nodejs.org/en/learn/typescript/run-natively) (later versions)
 
-FullSoak framework aims to support all major runtimes, though at writing time only Deno and Bun are covered.
+FullSoak framework aims to support all major runtimes, though at writing time only [Deno](https://github.com/fullsoak/deno-examples), [Bun](https://github.com/fullsoak/bun-examples), and [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples) (experimental) are covered.
