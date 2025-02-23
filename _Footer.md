@@ -1,4 +1,4 @@
-# Can I try it out online?
+# Can I try this framework out online?
 
 You can remix this Glitch example: https://preview.glitch.com/project/fullsoak (kudos to [@judeallred](https://github.com/judeallred))
 
