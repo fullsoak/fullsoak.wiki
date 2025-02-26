@@ -13,6 +13,16 @@ It is unclear when one might run into this issue. For example it was seen during
 
 If it happens to you, simply open the file `deno.json(c)` (or an equivalent file for your project) and edit the `import` value for `preact` to match the **exact value** packaged for the version of FullSoak you're using ([example for 0.12.1](https://jsr.io/@fullsoak/fullsoak/0.12.1/deno.jsonc#L25)). Note that "exact" here means <ins>character by character</ins>. For instance: if you have a caret (`^`) and the package doesn't have, you should remove it (and vice-versa).
 
+# Cannot read properties of undefined (reading '__H')
+
+If you ever got this error from the process log:
+```
+[uncaught application error]: TypeError - Cannot read properties of undefined (reading '__H')
+```
+
+It may be a sign that the `preact` module in the system cache is outdated. Suggested solution:
+- if it's Deno, try removing the `deno.lock` file and retry
+- if it's Node.js, Bun, CloudflareWorkers, or any scenario where you see a `node_modules` folder on your system (including when using Deno), try removing the `node_modules` folder and retry
 
 # My issue isn't listed here
 
