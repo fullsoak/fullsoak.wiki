@@ -1,6 +1,6 @@
 # Minimal project structure
 
-Examples are available for [Deno](https://github.com/fullsoak/deno-examples), [Bun](https://github.com/fullsoak/bun-examples), or [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples). Below is the minimal setup for Deno:
+Examples are available for [Deno](https://github.com/fullsoak/deno-examples), [Bun](https://github.com/fullsoak/bun-examples), [Node.js](https://github.com/fullsoak/nodejs-examples), and [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples). Below is the minimal setup for Deno:
 
 ```
 fullsoak-example
@@ -18,7 +18,7 @@ fullsoak-example
 
 # Live Deployment
 
-https://fullsoak.onrender.com/app
+https://fullsoak-examples.deno.dev/app | https://fullsoak-cloudflare-workers-examples.dklab.workers.dev/app
 
 ![ssr-60-large-min](https://github.com/user-attachments/assets/a2fa7e69-0095-4d38-9d01-b0ee3560261d)
 
