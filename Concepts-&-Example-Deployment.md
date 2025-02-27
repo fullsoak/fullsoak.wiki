@@ -18,7 +18,7 @@ fullsoak-example
 
 # Live Deployment
 
-https://fullsoak-examples.deno.dev/app | https://fullsoak-cloudflare-workers-examples.dklab.workers.dev/app
+https://fullsoak.onrender.com | https://fullsoak-examples.deno.dev
 
 ![ssr-60-large-min](https://github.com/user-attachments/assets/a2fa7e69-0095-4d38-9d01-b0ee3560261d)
 
@@ -64,6 +64,6 @@ Hydration: adding interactivity to the pure HTTP content. This concept is popula
 Environments where we can invoke a TypeScript (`.ts`) file directly without first transpiling it into vanilla JavaScript. At writing time, the major players in the market are:
 - [Deno](https://deno.com/)
 - [Bun](https://bun.sh/)
-- [Node.js](https://nodejs.org/en/learn/typescript/run-natively) (later versions)
+- [Node.js](https://nodejs.org/en/learn/typescript/run-natively) (later versions and/or with [tsx](https://tsx.is))
 
-FullSoak framework aims to support all major runtimes, though at writing time only [Deno](https://github.com/fullsoak/deno-examples), [Bun](https://github.com/fullsoak/bun-examples), and [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples) (experimental) are covered.
+FullSoak framework aims to support all major runtimes: [Deno](https://github.com/fullsoak/deno-examples), [Node.js](https://github.com/fullsoak/nodejs-examples), [Bun](https://github.com/fullsoak/bun-examples), and [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples) (experimental) are covered. The "no build config" commitment is held on the Deno setup while provided on the "best effort" basis for other setups.
