@@ -61,7 +61,7 @@ Hydration: adding interactivity to the pure HTTP content. This concept is popula
 
 ## TypeScript runtimes
 
-Environments where we can invoke a TypeScript (`.ts`) file directly without first transpiling it into vanilla JavaScript. At writing time, the major players in the market are:
+Environments where we can invoke a TypeScript (`.ts`) file directly without first _explicitly_ transpiling it into vanilla JavaScript. At writing time, the major players in the market are:
 - [Deno](https://deno.com/)
 - [Bun](https://bun.sh/)
 - [Node.js](https://nodejs.org/en/learn/typescript/run-natively) (later versions and/or with [tsx](https://tsx.is))
