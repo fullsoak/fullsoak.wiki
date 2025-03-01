@@ -1,6 +1,6 @@
 For now, there's no formal roadmap. Here's a list of unfiltered ideas in no special order of priority:
 
-- [ ] add support for preact DevTools
+- [x] add support for preact DevTools
 - [ ] consider support for preact refresh
 - [ ] add support for "bring-your-own-importmap"
 - [ ] add support for self-served core modules
