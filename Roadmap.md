@@ -10,6 +10,6 @@ For now, there's no formal roadmap. Here's a list of unfiltered ideas in no spec
 
 ---
 
-If you feel strongly for any topic, or wish to add a topic yourself, please feel free to [open a discussion](https://github.com/fullsoak/fullsoak/discussions/new/choose) or [file an issue](https://github.com/fullsoak/fullsoak/issues/new).
+If you feel strongly for any topic, or wish to add a topic yourself, please feel free to [open a discussion](https://github.com/fullsoak/fullsoak/discussions/new?category=ideas) or [file an issue](https://github.com/fullsoak/fullsoak/issues/new).
 
 Co-contributors are especially appreciated ❤️
