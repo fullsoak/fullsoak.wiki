@@ -18,7 +18,7 @@ fullsoak-example
 
 # Live Deployment
 
-https://fullsoak.onrender.com | https://fullsoak-examples.deno.dev
+https://fullsoak.deno.dev/lab | https://fullsoak.up.railway.app
 
 ![ssr-60-large-min](https://github.com/user-attachments/assets/a2fa7e69-0095-4d38-9d01-b0ee3560261d)
 
